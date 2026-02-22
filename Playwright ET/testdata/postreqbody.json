@@ -1,0 +1,11 @@
+{
+    "firstname": "rahul",
+    "lastname": "dhoke",
+    "totalprice": 171,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2019-11-26",
+        "checkout": "2020-05-27"
+    },
+    "additionalneeds": "Breakfast"
+}
